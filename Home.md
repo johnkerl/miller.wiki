@@ -1,1 +1,1 @@
-Welcome to the miller wiki!
+Please see http://johnkerl.org/miller/doc/index.html
