@@ -1,1 +1,0 @@
-Please see http://johnkerl.org/miller/doc/index.html
